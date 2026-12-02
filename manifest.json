@@ -1,19 +1,19 @@
 {
-  "latest_run_id": "20261201-card-313",
-  "latest_seq": 313,
+  "latest_run_id": "20261202-card-314",
+  "latest_seq": 314,
   "per_cluster": {
     "mlb": {
       "availability_status": "ok",
-      "last_checked_et": "Dec 1, 2026 \u00b7 2:42 AM ET",
-      "last_checked_utc": "2026-12-01T07:42:10.159029+00:00",
+      "last_checked_et": "Dec 2, 2026 \u00b7 2:42 AM ET",
+      "last_checked_utc": "2026-12-02T07:42:09.768769+00:00",
       "model_versions": {
         "mlb": "2.3.2",
         "nba": "1.0.0",
         "nfl": "1.1.1",
         "wnba": "1.0.1"
       },
-      "run_id": "20261201-card-313",
-      "seq": 313,
+      "run_id": "20261202-card-314",
+      "seq": 314,
       "validation_status": "approved"
     },
     "nba": {
@@ -26,8 +26,8 @@
         "nfl": "1.1.1",
         "wnba": "1.0.1"
       },
-      "run_id": "20261201-card-313",
-      "seq": 313,
+      "run_id": "20261202-card-314",
+      "seq": 314,
       "validation_status": "unknown"
     },
     "nfl": {
@@ -40,8 +40,8 @@
         "nfl": "1.1.1",
         "wnba": "1.0.1"
       },
-      "run_id": "20261201-card-313",
-      "seq": 313,
+      "run_id": "20261202-card-314",
+      "seq": 314,
       "validation_status": "approved"
     },
     "wnba": {
@@ -54,13 +54,13 @@
         "nfl": "1.1.1",
         "wnba": "1.0.1"
       },
-      "run_id": "20261201-card-313",
-      "seq": 313,
+      "run_id": "20261202-card-314",
+      "seq": 314,
       "validation_status": "approved"
     }
   },
-  "updated_at_et": "Dec 01, 2026 \u00b7 06:40 PM ET",
-  "updated_at_utc": "2026-12-01T23:40:09.104492+00:00",
-  "verified_at_utc": "2026-12-01T23:42:11.555639+00:00",
-  "verified_run_id": "20261201-card-313"
+  "updated_at_et": "Dec 02, 2026 \u00b7 06:39 PM ET",
+  "updated_at_utc": "2026-12-02T23:39:19.251107+00:00",
+  "verified_at_utc": null,
+  "verified_run_id": null
 }
